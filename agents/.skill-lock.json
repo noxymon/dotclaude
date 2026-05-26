@@ -1,0 +1,83 @@
+{
+  "version": 3,
+  "skills": {
+    "kubernetes-specialist": {
+      "source": "jeffallan/claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jeffallan/claude-skills.git",
+      "skillPath": "skills/kubernetes-specialist/SKILL.md",
+      "skillFolderHash": "d6b9d64e6eeba82ed0b4730e496175369698d53a",
+      "installedAt": "2026-03-11T03:35:53.642Z",
+      "updatedAt": "2026-03-11T03:43:34.383Z"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "c2f31172b6f256272305a5e6e7228b258446899f",
+      "installedAt": "2026-03-11T03:36:02.012Z",
+      "updatedAt": "2026-03-11T03:36:02.012Z"
+    },
+    "architecture-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/backend-development/skills/architecture-patterns/SKILL.md",
+      "skillFolderHash": "e210508eb986c748fce92b191d84f0430da62277",
+      "installedAt": "2026-03-18T07:06:23.971Z",
+      "updatedAt": "2026-03-18T07:06:23.971Z"
+    },
+    "microservices-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/backend-development/skills/microservices-patterns/SKILL.md",
+      "skillFolderHash": "e8bc26015b552c24e5276c05bd84a09d67c6dc1b",
+      "installedAt": "2026-03-18T07:06:33.924Z",
+      "updatedAt": "2026-03-18T07:06:33.924Z"
+    },
+    "golang-pro": {
+      "source": "jeffallan/claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jeffallan/claude-skills.git",
+      "skillPath": "skills/golang-pro/SKILL.md",
+      "skillFolderHash": "21c16cca0eaf425259a5aebc2de99ee64807b500",
+      "installedAt": "2026-03-18T07:08:30.847Z",
+      "updatedAt": "2026-03-18T07:08:30.847Z"
+    },
+    "golang-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/golang-patterns/SKILL.md",
+      "skillFolderHash": "1f85aa91c8e9e901953ad3215c826f2a31a5b6e3",
+      "installedAt": "2026-03-18T07:08:42.837Z",
+      "updatedAt": "2026-03-18T07:08:42.837Z"
+    },
+    "go-context": {
+      "source": "cxuu/golang-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cxuu/golang-skills.git",
+      "skillPath": "skills/go-context/SKILL.md",
+      "skillFolderHash": "944d9de3ea81fe5ac4e6bc691affe7e02baa0d7f",
+      "installedAt": "2026-03-18T07:09:43.761Z",
+      "updatedAt": "2026-03-18T07:09:43.761Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-cli",
+    "opencode",
+    "warp",
+    "claude-code"
+  ]
+}
