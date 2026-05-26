@@ -33,7 +33,8 @@
     "caveman@caveman": true,
     "ruby-lsp@claude-plugins-official": true,
     "kotlin-lsp@claude-plugins-official": true,
-    "superpowers@claude-plugins-official": true
+    "superpowers@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "context-mode": {
@@ -86,6 +87,10 @@
     "mcp-kafka": {
       "type": "sse",
       "url": "http://localhost:8000/sse"
+    },
+    "atlassian": {
+      "type": "sse",
+      "url": "https://mcp.atlassian.com/v1/sse"
     }
   },
   "disabledMcpServers": []
