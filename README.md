@@ -7,7 +7,8 @@ Drop-in for `~/.claude/` and `~/.agents/` on a new machine.
 
 ```
 dotclaude/
-├── install.sh              # symlinks repo files into ~/.claude and ~/.agents
+├── install.ts              # cross-platform installer (Node + TypeScript)
+├── package.json            # dev deps: tsx, @types/node
 ├── claude/
 │   ├── settings.json       # hooks, MCP servers, enabledPlugins, marketplaces
 │   └── CLAUDE.md           # global system prompt (code-indexer rules, etc.)
@@ -18,14 +19,28 @@ dotclaude/
 
 ## Install
 
+Requires **Node.js ≥ 18** (Windows, macOS, Linux).
+
 ```sh
-git clone https://github.com/noxymon/dotclaude.git ~/Documents/Code/dotclaude
-cd ~/Documents/Code/dotclaude
-./install.sh
+git clone https://github.com/noxymon/dotclaude.git
+cd dotclaude
+npx -y tsx install.ts
 ```
 
-`install.sh` is idempotent: existing files are backed up to
-`<path>.bak.<timestamp>` before linking.
+Or with the package script:
+
+```sh
+npm install
+npm run setup
+```
+
+The installer is idempotent:
+
+- Existing real files at the target are renamed to `<path>.bak.<timestamp>`
+- Existing symlinks are replaced
+- On Windows, directory links use junctions (no admin required); file
+  symlinks fall back to plain copy if permission is denied (enable Developer
+  Mode to get true symlinks).
 
 ## What's exported
 

@@ -1,0 +1,16 @@
+{
+  "name": "dotclaude",
+  "private": true,
+  "type": "module",
+  "description": "Portable Claude Code config installer",
+  "scripts": {
+    "setup": "tsx install.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
